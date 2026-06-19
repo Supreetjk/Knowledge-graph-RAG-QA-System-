@@ -1,0 +1,25 @@
+# Core API
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# Settings & env
+pydantic
+pydantic-settings
+python-dotenv
+
+# LLM & Embeddings — Google Gemini
+google-generativeai
+
+# Knowledge Graph — Neo4j
+neo4j
+
+# Document parsing
+pypdf
+python-docx
+
+# Frontend — 1.40+ supports numpy 2.x
+streamlit
+requests
+pyvis
